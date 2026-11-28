@@ -13,7 +13,7 @@ Low-cost sensor node to study how yard soil moisture responds to watering and ra
 
 - Build a low-cost sensor node that logs soil moisture, air temperature, and humidity.
 - Test its accuracy against oven-dried soil samples.
-- Measure how soil moisture responds to watering and weather.
+- Measure how soil moisture is affected by watering and weather.
 - Ask whether this data could support a schedule that avoids unnecessary watering.
 
 ## Who would benefit
